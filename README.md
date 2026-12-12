@@ -19,13 +19,16 @@ Las capturas incluidas documentan la apariencia visual de las demostraciones. No
 ## Capturas del proyecto
 
 ### Facebook
-![Captura de la demostración visual de Facebook](capturas/facebook.webp)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f6d94d36-fd89-4f23-b164-a045a5702572" />
+
 
 ### Google
-![Captura de la demostración visual de Google](capturas/google.webp)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7a4d251e-1f2d-4f5c-8e6b-627b3ac2ae62" />
+
 
 ### Snapchat
-![Captura de la demostración visual de Snapchat](capturas/snapchat.webp)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/34ec7b50-3907-464d-b8dc-b0cc4a901cbc" />
+
 
 ## Estructura del repositorio
 
