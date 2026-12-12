@@ -1,8 +1,81 @@
-Si gustan pueden unir el login a una base de datos de momento solo guarda los datos de la victima en un txt.
-https://tkxf8z-8080.csb.app/
-![image](https://github.com/user-attachments/assets/8054b464-481c-4aea-a18e-1e2646f9fcf7)
-https://9t8t6n-8080.csb.app/
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/fa641d30-ccae-442e-aced-f5779e058641" />
-https://4n5gpy-8080.csb.app/
-<img width="1366" height="768" alt="Captura de pantalla (396)" src="https://github.com/user-attachments/assets/a589ced2-b1d8-48bb-bc21-67fe33d2825a" />
+<div align="center">
 
+# Phishing – Proyecto educativo de ciberseguridad
+
+**Demostración visual de páginas de inicio de sesión para estudiar la suplantación de identidad (phishing).**
+
+![Categoría](https://img.shields.io/badge/Categoría-Ciberseguridad-red)
+![Enfoque](https://img.shields.io/badge/Enfoque-Educativo-blue)
+![Estado](https://img.shields.io/badge/Proyecto-Demostración-informational)
+
+</div>
+
+## Descripción
+
+Este repositorio reúne ejemplos de páginas web inspiradas en interfaces de inicio de sesión conocidas. Su propósito es apoyar el aprendizaje sobre cómo puede presentarse la suplantación de identidad en Internet y ayudar a reconocer señales de sitios engañosos.
+
+Las capturas incluidas documentan la apariencia visual de las demostraciones. No representan páginas oficiales de las plataformas mencionadas.
+
+## Capturas del proyecto
+
+### Facebook
+![Captura de la demostración visual de Facebook](capturas/facebook.webp)
+
+### Google
+![Captura de la demostración visual de Google](capturas/google.webp)
+
+### Snapchat
+![Captura de la demostración visual de Snapchat](capturas/snapchat.webp)
+
+## Estructura del repositorio
+
+```text
+Phishing/
+├── SnapChat/
+├── facebook/
+├── google/
+├── capturas/
+│   ├── facebook.webp
+│   ├── google.webp
+│   └── snapchat.webp
+└── README.md
+```
+
+## Objetivos de aprendizaje
+
+- Comprender qué es el phishing y cómo funciona la suplantación de identidad.
+- Reconocer señales visuales y técnicas de páginas sospechosas.
+- Analizar los riesgos de introducir información en sitios no verificados.
+- Promover hábitos de navegación seguros.
+
+## Uso responsable
+
+Este material debe utilizarse únicamente con fines educativos y en un entorno controlado.
+
+- No publiques ni distribuyas las páginas como si fueran servicios oficiales.
+- No solicites, captures ni almacenes contraseñas, códigos de verificación u otras credenciales reales.
+- Utiliza exclusivamente datos ficticios en las demostraciones.
+- No envíes enlaces a personas para inducirlas a introducir información.
+- Respeta la privacidad, las marcas y los términos de servicio de terceros.
+
+## Cómo protegerse del phishing
+
+1. Comprueba cuidadosamente el dominio antes de iniciar sesión.
+2. Evita abrir enlaces inesperados recibidos por correo o mensajería.
+3. Accede a los servicios escribiendo su dirección oficial o usando la aplicación oficial.
+4. Activa la autenticación multifactor.
+5. Nunca compartas contraseñas ni códigos de verificación.
+
+## Autor
+
+**Aldair – Desarrollador de Software**
+
+GitHub: [Aldair-Desarrollador-de-Software](https://github.com/Aldair-Desarrollador-de-Software)
+
+## Repositorio
+
+[Phishing en GitHub](https://github.com/Aldair-Desarrollador-de-Software/Phishing)
+
+---
+
+*Proyecto académico de concientización sobre phishing y seguridad digital.*
